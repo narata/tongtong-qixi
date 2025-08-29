@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>给彤彤的七夕礼物</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 配置Tailwind自定义颜色和字体 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        love: {
+                            pink: '#FF6B8B',
+                            purple: '#A77DC2',
+                            light: '#FFEFF2',
+                            dark: '#8B3A62'
+                        }
+                    },
+                    fontFamily: {
+                        romantic: ['Dancing Script', 'cursive', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- 引入Google字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            }
+            .heart-beat {
+                animation: heartbeat 1.5s ease-in-out infinite;
+            }
+            .float {
+                animation: float 6s ease-in-out infinite;
+            }
+            .fade-in {
+                animation: fadeIn 1.5s ease-in forwards;
+            }
+            .slide-up {
+                animation: slideUp 1.5s ease-out forwards;
+            }
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            14% { transform: scale(1.1); }
+            28% { transform: scale(1); }
+            42% { transform: scale(1.1); }
+            70% { transform: scale(1); }
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { 
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* 初始隐藏动画元素 */
+        .hidden-animate {
+            opacity: 0;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-love-light to-purple-100 min-h-screen overflow-x-hidden">
+    <!-- 顶部装饰 -->
+    <div class="absolute top-0 left-0 w-full overflow-hidden h-24 pointer-events-none">
+        <div class="absolute top-0 left-0 w-full h-48 bg-gradient-to-b from-love-pink/20 to-transparent transform -rotate-1"></div>
+    </div>
+
+    <!-- 主容器 -->
+    <div class="container mx-auto px-4 py-16 relative z-10">
+        <!-- 标题部分 -->
+        <header class="text-center mb-16 hidden-animate" style="animation-delay: 0.3s;">
+            <h1 class="font-romantic text-[clamp(2.5rem,8vw,5rem)] text-love-dark font-bold mb-4 text-shadow">亲爱的彤彤</h1>
+            <div class="w-32 h-1 bg-love-pink mx-auto rounded-full mb-6"></div>
+            <p class="text-[clamp(1.2rem,4vw,1.8rem)] font-romantic text-love-purple">七夕节快乐 ❤️</p>
+        </header>
+        
+        <!-- 主要内容区 -->
+        <main class="max-w-3xl mx-auto">
+            <!-- 爱心动画区域 -->
+            <div class="flex justify-center my-12 hidden-animate" style="animation-delay: 0.6s;">
+                <div class="relative w-64 h-64 md:w-80 md:h-80">
+                    <!-- 背景装饰爱心 -->
+                    <div class="absolute inset-0 heart-beat opacity-30">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <path fill="#FF6B8B" d="M100 15C65 15 50 40 50 70c0 30 45 80 50 95 5-15 50-65 50-95 0-30-15-55-40-55z" />
+                        </svg>
+                    </div>
+                    <!-- 主要爱心 -->
+                    <div class="absolute inset-0 heart-beat" style="animation-delay: 0.3s;">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <path fill="#FF6B8B" d="M100 30C70 30 55 50 55 75c0 25 35 65 45 85 10-20 45-60 45-85 0-25-15-45-45-45z" />
+                        </svg>
+                    </div>
+                    <!-- 中心文字 -->
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <span class="font-romantic text-white text-2xl md:text-3xl text-shadow">我爱你</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 情书内容 -->
+            <div class="bg-white/70 backdrop-blur-sm rounded-2xl p-8 shadow-xl mb-16 hidden-animate" style="animation-delay: 0.9s;">
+                <p class="text-lg md:text-xl leading-relaxed mb-6 text-gray-700">
+                    亲爱的彤彤，
+                </p>
+                <p class="text-lg md:text-xl leading-relaxed mb-6 text-gray-700">
+                    又是一年七夕，天上的牛郎织女相会，而我最幸运的是，能时时刻刻与你相伴。想到你，我的心就像被温暖的阳光照耀着，充满了幸福和喜悦。
+                </p>
+                <p class="text-lg md:text-xl leading-relaxed mb-6 text-gray-700">
+                    你是我最爱的宝宝，你的笑容能驱散我所有的烦恼，你的温柔能抚平我所有的不安。和你在一起的每一天，都是我生命中最珍贵的时光。
+                </p>
+                <p class="text-lg md:text-xl leading-relaxed mb-6 text-gray-700">
+                    最近你感冒了，我特别心疼。希望我的这份小礼物能给你带来一些温暖和力量，祝愿你能快点好起来，恢复往日的活力和神采。
+                </p>
+                <p class="text-lg md:text-xl leading-relaxed mb-6 text-gray-700">
+                    我会一直在你身边照顾你、陪伴你，就像星星永远守护着月亮。
+                </p>
+                <p class="text-lg md:text-xl leading-relaxed font-romantic text-love-purple text-right">
+                    永远爱你的健健
+                </p>
+            </div>
+            
+            <!-- 康复祝福 -->
+            <div class="bg-love-pink/10 rounded-2xl p-8 border border-love-pink/30 mb-16 hidden-animate" style="animation-delay: 1.2s;">
+                <h2 class="text-2xl md:text-3xl font-romantic text-love-dark text-center mb-6">祝彤彤早日康复</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                    <div class="bg-white rounded-xl p-4 shadow-md float">
+                        <i class="fa fa-heartbeat text-3xl text-love-pink mb-2"></i>
+                        <p>身体健康</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 shadow-md float" style="animation-delay: 0.5s;">
+                        <i class="fa fa-smile-o text-3xl text-love-pink mb-2"></i>
+                        <p>笑容常在</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 shadow-md float" style="animation-delay: 1s;">
+                        <i class="fa fa-leaf text-3xl text-love-pink mb-2"></i>
+                        <p>充满活力</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 shadow-md float" style="animation-delay: 1.5s;">
+                        <i class="fa fa-star text-3xl text-love-pink mb-2"></i>
+                        <p>好运连连</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 互动区域 -->
+            <div class="text-center hidden-animate" style="animation-delay: 1.5s;">
+                <button id="surpriseBtn" class="bg-love-pink hover:bg-love-dark text-white font-bold py-3 px-8 rounded-full shadow-lg transform transition hover:scale-105 focus:outline-none focus:ring-2 focus:ring-love-pink focus:ring-opacity-50">
+                    点击查看我的小惊喜
+                </button>
+                
+                <div id="surpriseMessage" class="mt-8 hidden fade-in">
+                    <div class="bg-white rounded-2xl p-6 shadow-xl inline-block">
+                        <p class="font-romantic text-2xl text-love-purple">
+                            等你感冒好了，带你去吃你最爱的三文鱼啊，然后一起坏坏，哈哈 ❤️
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- 页脚 -->
+        <footer class="text-center mt-24 text-gray-500 text-sm hidden-animate" style="animation-delay: 1.8s;">
+            <p>用我全部的爱制作 ❤️ 七夕快乐 2025</p>
+        </footer>
+    </div>
+    
+    <!-- 背景装饰元素 -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
+        <div class="absolute top-[10%] left-[5%] w-16 h-16 bg-love-pink/20 rounded-full blur-xl float"></div>
+        <div class="absolute top-[30%] right-[10%] w-24 h-24 bg-love-purple/20 rounded-full blur-xl float" style="animation-delay: 2s;"></div>
+        <div class="absolute bottom-[20%] left-[15%] w-20 h-20 bg-love-pink/20 rounded-full blur-xl float" style="animation-delay: 4s;"></div>
+    </div>
+
+    <script>
+        // 页面加载完成后显示动画元素
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.hidden-animate');
+            animatedElements.forEach(el => {
+                el.classList.remove('hidden-animate');
+                el.classList.add('fade-in');
+            });
+            
+            // 惊喜按钮功能
+            const surpriseBtn = document.getElementById('surpriseBtn');
+            const surpriseMessage = document.getElementById('surpriseMessage');
+            
+            surpriseBtn.addEventListener('click', function() {
+                surpriseMessage.classList.remove('hidden');
+                
+                // 创建一些飘落的爱心
+                createFallingHearts();
+            });
+        });
+        
+        // 创建飘落的爱心
+        function createFallingHearts() {
+            const container = document.body;
+            const numHearts = 30;
+            
+            for (let i = 0; i < numHearts; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '❤️';
+                heart.style.position = 'fixed';
+                heart.style.top = '-20px';
+                heart.style.left = `${Math.random() * 100}vw`;
+                heart.style.fontSize = `${Math.random() * 10 + 10}px`;
+                heart.style.opacity = Math.random() * 0.8 + 0.2;
+                heart.style.animation = `falling ${Math.random() * 3 + 3}s linear forwards`;
+                heart.style.transform = `rotate(${Math.random() * 360}deg)`;
+                heart.style.pointerEvents = 'none';
+                heart.style.zIndex = '100';
+                
+                container.appendChild(heart);
+                
+                // 动画结束后移除元素
+                setTimeout(() => {
+                    heart.remove();
+                }, 6000);
+            }
+            
+            // 添加飘落动画样式
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes falling {
+                    to {
+                        transform: translateY(100vh) rotate(${Math.random() * 360}deg);
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+    </script>
+</body>
+</html>
